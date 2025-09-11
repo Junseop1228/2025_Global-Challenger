@@ -5,8 +5,10 @@ import {
   Route,
   Navigate,
 } from "react-router-dom";
+
 import UploadPage from "./pages/UploadPage";
 import PredictionPage from "./pages/PredictionPage";
+import ExplainPredictionPage from "./pages/ExplainPredictionPage";
 
 function App() {
   return (
@@ -26,6 +28,7 @@ function App() {
             <Route path="/" element={<Navigate to="/upload" />} />
             <Route path="/upload" element={<UploadPage />} />
             <Route path="/predict" element={<PredictionPage />} />
+            <Route path="/explain-prediction" element={<ExplainPredictionPage />} />
           </Routes>
         </div>
       </div>
