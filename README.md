@@ -1,3 +1,17 @@
+> [!NOTE]
+> **About this fork — Junseop Kim's contribution**
+>
+> **Gold award, ITM Global Challenger 2025 (SeoulTech ITM program)** · Team of 3 · **Role: Backend**
+>
+> An LLM-assisted data analysis platform: upload a CSV or Excel file, and it runs preprocessing, exploratory analysis, model training, prediction and plain-language explanation in one flow. Built with FastAPI, React and Gemini.
+>
+> - Built the backend: the LLM API endpoints and the service workflow that chains preprocessing, training and prediction.
+> - The code was uploaded to this repository by a teammate, so the commit history does not show individual contributions.
+>
+> The original team documentation (Korean) follows below.
+
+---
+
 # 📊 2025 Global-Challenger: Data Insight Platform
 
 LLM 기반 자동 전처리 · EDA · 머신러닝 학습 · 시각화를 통합한 데이터 분석 파이프라인입니다.  
